@@ -1,0 +1,306 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+/* Blog details page. --accent / --accent-hover are provided
+   globally by css/site-process/include/header.css;
+   #back-to-top is styled in css/site-process/include/footer.css. */
+
+    :root {
+      --bg: #f5f5f7;
+      --card: rgba(255, 255, 255, 0.82);
+      --ink: #1a1a1a;
+      --ink-2: #555;
+      --ink-3: #888;
+      --border: rgba(0, 0, 0, 0.07);
+      --radius: 22px;
+      --shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.75;
+    }
+
+    .blog-hero {
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin: 1.5rem 0 3rem;
+    }
+
+    .blog-cover {
+      position: relative;
+      line-height: 0;
+    }
+
+    .blog-cover img {
+      width: 100%;
+      height: auto;
+      max-height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .date-badge {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.55rem 1.1rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 1rem;
+      box-shadow: 0 6px 18px rgba(231, 76, 60, 0.35);
+      z-index: 5;
+    }
+
+    .blog-header {
+      padding: 2.5rem 3rem 1.5rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .blog-header h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      margin: 0 0 0.75rem;
+      color: var(--ink);
+      line-height: 1.25;
+      letter-spacing: -0.4px;
+    }
+
+    .blog-header .lead {
+      color: var(--ink-2);
+      font-size: 1.05rem;
+    }
+
+    .blog-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.4rem;
+      color: var(--ink-3);
+      font-size: 0.98rem;
+      margin: 1.2rem 0 0;
+      list-style: none;
+      padding: 0;
+    }
+
+    .blog-meta li {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .blog-meta a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .blog-meta a:hover { text-decoration: underline; }
+
+    .blog-content {
+      padding: 2.5rem 3rem 3rem;
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    .content {
+      line-height: 1.9;
+    }
+    .content p { margin-bottom: 1.4rem; }
+
+    .tags {
+      margin: 2.5rem 0 3rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+
+    .badge-tag {
+      background: rgba(0, 0, 0, 0.05);
+      color: #555;
+      padding: 0.5rem 1.15rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.25s ease;
+    }
+    .badge-tag:hover {
+      background: var(--accent);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .like-section {
+      text-align: center;
+      margin: 2.5rem 0;
+      padding: 1.5rem 0;
+    }
+
+    .btn-like {
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .like-heart {
+      font-size: 4.2rem;
+      transition: transform 0.2s ease, color 0.25s ease;
+    }
+    #like-btn:hover .like-heart { transform: scale(1.12); }
+    #like-btn:active .like-heart { transform: scale(0.92); }
+
+    .related-section {
+      margin: 3.5rem 0 1rem;
+    }
+
+    .related-section h4 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.4rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+    }
+
+    .related-card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      transition: all 0.28s ease;
+      height: 100%;
+    }
+    .related-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+    }
+    .related-card .card-body { padding: 1.4rem 1.5rem; }
+    .related-card .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.7rem;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      color: var(--ink);
+    }
+    .related-meta {
+      font-size: 0.88rem;
+      color: var(--ink-3);
+    }
+
+    .reviews-section {
+      margin-top: 3.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .review-card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.5) !important;
+      border-radius: 18px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+      margin-bottom: 1.25rem;
+    }
+
+    .avatar {
+      min-width: 28px;
+    }
+
+    .profile-link {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .profile-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .stars { font-size: 1.35rem; letter-spacing: 2px; }
+    .star-filled { color: #fbbf24; }
+    .star-empty { color: #e5e7eb; }
+
+    .btn-warning {
+      background: var(--accent) !important;
+      border-color: var(--accent) !important;
+      padding: 0.7rem 2rem;
+      font-weight: 600;
+      border-radius: 50px !important;
+    }
+    .btn-warning:hover {
+      background: var(--accent-hover) !important;
+      border-color: var(--accent-hover) !important;
+    }
+
+    .btn-primary {
+      background: var(--accent) !important;
+      border-color: var(--accent) !important;
+      border-radius: 50px !important;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover) !important;
+    }
+
+    .thread-container { position: relative; }
+    .thread-line {
+      position: relative;
+      padding-left: 1.25rem;
+    }
+    .thread-line.border-start {
+      border-color: rgba(231, 76, 60, 0.25) !important;
+      border-width: 3px !important;
+    }
+    .thread-line.border-2 {
+      border-width: 2px !important;
+      border-color: #adb5bd !important;
+    }
+
+    .hover-scale:hover { transform: scale(1.12); }
+    .cursor-pointer { cursor: pointer; }
+
+    .form-control {
+      border-radius: 12px !important;
+      border: 1px solid var(--border);
+    }
+    .form-control:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.12);
+    }
+
+
+    @media (max-width: 992px) {
+      .blog-header, .blog-content {
+        padding-left: 1.75rem;
+        padding-right: 1.75rem;
+      }
+      .blog-header h1 { font-size: 2rem; }
+    }
+
+    @media (max-width: 576px) {
+      .blog-meta {
+        flex-direction: column;
+        gap: 0.6rem;
+        align-items: center;
+      }
+      .blog-header h1 { font-size: 1.7rem; }
+      .blog-cover img { max-height: 280px; }
+      .like-heart { font-size: 3.4rem; }
+    }
+  

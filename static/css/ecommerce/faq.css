@@ -1,0 +1,332 @@
+/* =========================================
+   KINGFOOD FAQ - PREMIUM GLASSMORPHISM
+========================================= */
+
+.kingfood-faq-section {
+    --faq-red: #e74c3c;
+    --faq-dark: #252525;
+    --faq-muted: #777;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 100px 20px 120px;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(231, 76, 60, .12), transparent 35%),
+        radial-gradient(circle at 90% 80%, rgba(255, 190, 160, .22), transparent 35%),
+        linear-gradient(135deg, #fffafa, #f8f5f3 50%, #fff);
+}
+
+/* Decorative background lights */
+.kingfood-faq-section::before,
+.kingfood-faq-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+}
+
+.kingfood-faq-section::before {
+    background: rgba(231, 76, 60, .12);
+    top: 5%;
+    left: -150px;
+}
+
+.kingfood-faq-section::after {
+    background: rgba(255, 180, 150, .15);
+    bottom: 5%;
+    right: -150px;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.kingfood-faq-section .heading-title {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.kingfood-faq-section .heading-title h2 {
+    color: var(--faq-dark);
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.kingfood-faq-section .heading-title h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    margin: 20px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff9a85, var(--faq-red));
+}
+
+.kingfood-faq-section .heading-title p {
+    color: var(--faq-muted);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 720px;
+    margin: auto;
+}
+
+/* =========================================
+   FAQ LIST
+========================================= */
+
+.kingfood-faq-list {
+    max-width: 950px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* =========================================
+   GLASS CARDS
+========================================= */
+
+.kingfood-faq-item {
+    position: relative;
+    background: rgba(255, 255, 255, .62);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, .85);
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 30px rgba(40, 30, 25, .045),
+        inset 0 1px 0 rgba(255, 255, 255, .9);
+
+    overflow: hidden;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease,
+        background .35s ease;
+}
+
+/* Hover */
+.kingfood-faq-item:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, .85);
+    border-color: rgba(231, 76, 60, .25);
+
+    box-shadow:
+        0 14px 35px rgba(231, 76, 60, .09),
+        0 5px 15px rgba(0, 0, 0, .025);
+}
+
+/* =========================================
+   QUESTION
+========================================= */
+
+.kingfood-faq-item summary {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 65px 25px 28px;
+
+    cursor: pointer;
+    list-style: none;
+
+    color: #292929;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.7;
+
+    transition: color .3s ease;
+}
+
+.kingfood-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.kingfood-faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    background: rgba(231, 76, 60, .09);
+    color: var(--faq-red);
+
+    font-size: 23px;
+    font-weight: 400;
+
+    transition: all .35s ease;
+}
+
+/* Active question */
+.kingfood-faq-item[open] {
+    background: rgba(255, 255, 255, .88);
+    border-color: rgba(231, 76, 60, .3);
+    box-shadow: 0 15px 40px rgba(231, 76, 60, .08);
+}
+
+.kingfood-faq-item[open] summary {
+    color: var(--faq-red);
+}
+
+.kingfood-faq-item[open] summary::after {
+    content: "−";
+    color: white;
+    background: var(--faq-red);
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* =========================================
+   ANSWER
+========================================= */
+
+.faq-answer {
+    padding: 0 28px 25px;
+    animation: faqReveal .35s ease both;
+}
+
+.faq-answer p {
+    position: relative;
+    margin: 0;
+    padding: 18px 20px;
+
+    border-left: 3px solid rgba(231, 76, 60, .65);
+    border-radius: 0 12px 12px 0;
+
+    background: rgba(231, 76, 60, .035);
+
+    color: #666;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* =========================================
+   ANSWER LINK
+========================================= */
+
+.faq-menu-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 18px 0 0 5px;
+    padding: 10px 17px;
+
+    border-radius: 10px;
+    background: rgba(231, 76, 60, .08);
+
+    color: var(--faq-red);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all .3s ease;
+}
+
+.faq-menu-link:hover {
+    background: var(--faq-red);
+    color: #fff;
+    transform: translateX(4px);
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes faqReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.kingfood-faq-item summary:focus-visible {
+    outline: 3px solid rgba(231, 76, 60, .4);
+    outline-offset: -4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kingfood-faq-item,
+    .kingfood-faq-item summary,
+    .faq-menu-link {
+        transition: none;
+    }
+
+    .faq-answer {
+        animation: none;
+    }
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+    .kingfood-faq-section {
+        padding: 65px 15px 80px;
+    }
+
+    .kingfood-faq-section .heading-title {
+        margin-bottom: 40px;
+    }
+
+    .kingfood-faq-section .heading-title p {
+        font-size: 14px;
+    }
+
+    .kingfood-faq-list {
+        gap: 12px;
+    }
+
+    .kingfood-faq-item {
+        border-radius: 16px;
+    }
+
+    .kingfood-faq-item summary {
+        padding: 19px 55px 19px 18px;
+        font-size: 14px;
+    }
+
+    .kingfood-faq-item summary::after {
+        right: 15px;
+        width: 30px;
+        height: 30px;
+    }
+
+    .faq-answer {
+        padding: 0 17px 20px;
+    }
+
+    .faq-answer p {
+        font-size: 13px;
+        padding: 14px;
+    }
+}

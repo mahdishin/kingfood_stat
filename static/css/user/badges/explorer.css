@@ -1,0 +1,137 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+:root {
+            --badge-width: 120px;
+            --badge-height: 120px;
+            --icon-size: 64px;
+            --border-radius: 16px;
+            --progress-height: 8px;
+            --spacing: 1rem;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #fdfaf5, #f8f1e9);
+        }
+        
+        .explorer-section {
+            padding: 70px 0;
+        }
+        
+        .explorer-container {
+            background: white;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 12px 40px rgba(139, 69, 19, 0.08);
+            max-width: 1200px;
+            margin: auto;
+        }
+        
+        .page-title {
+            font-weight: 700;
+            color: #4a2c0b;
+            margin-bottom: 2rem;
+        }
+        
+        .category-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #4a2c0b;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f0e6dc;
+        }
+        
+        .badge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: var(--spacing);
+        }
+        
+        .badge-card {
+            position: relative;
+            background: #fff;
+            border-radius: var(--border-radius);
+            padding: 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .badge-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .badge-card.earned {
+            border: 2px solid #28a745;
+        }
+        
+        .badge-card.in-progress {
+            border: 2px solid #ffc107;
+        }
+        
+        .badge-card.locked {
+            opacity: 0.6;
+            filter: grayscale(100%);
+        }
+        
+        .badge-icon {
+            width: var(--icon-size);
+            height: var(--icon-size);
+            margin: 0 auto 1rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        
+        .badge-name {
+            font-weight: 600;
+            color: #4a2c0b;
+            margin-bottom: 0.25rem;
+        }
+        
+        .badge-level {
+            font-size: 0.8rem;
+            font-weight: 500;
+            padding: 0.25rem 0.5rem;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .badge-description {
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+        
+        .progress-bar-container {
+            margin-top: 0.5rem;
+            height: var(--progress-height);
+            background: #e9ecef;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            transition: width 0.3s ease;
+        }
+        
+        .progress-text {
+            font-size: 0.75rem;
+            color: #6c757d;
+            margin-top: 0.25rem;
+        }
+        
+        .remaining-text {
+            font-size: 0.7rem;
+            color: #868e96;
+            margin-top: 0.25rem;
+        }
+    

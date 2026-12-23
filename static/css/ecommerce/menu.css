@@ -1,0 +1,500 @@
+
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY
+   KINGFOOD.CA
+========================================================== */
+
+:root {
+    --radius-lg: 24px;
+    --radius-md: 16px;
+}
+
+/* ==========================================================
+   GENERAL
+========================================================== */
+
+body {
+    background: #f5f5f7;
+}
+
+/* ==========================================================
+   MENU SECTION
+========================================================== */
+
+.menu-box {
+    background: #f5f5f7;
+    padding: 80px 0 100px;
+}
+
+.heading-title h2 {
+    font-weight: 800;
+    font-size: 2.3rem;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.75rem;
+}
+
+.heading-title p {
+    color: var(--text-muted);
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+}
+
+/* ==========================================================
+   MENU FILTER BUTTONS
+========================================================== */
+
+.special-menu .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 2.5rem;
+}
+
+.special-menu .button-group button {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 50px;
+
+    padding: 0.55rem 1.4rem;
+
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--text-dark);
+
+    transition: all 0.25s ease;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+}
+
+.special-menu .button-group button:hover,
+.special-menu .button-group button.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.25);
+}
+
+/* ==========================================================
+   ISOTOPE GRID
+========================================================== */
+
+.special-list {
+    overflow: visible !important;
+}
+
+.special-list .special-grid {
+    height: auto !important;
+    overflow: visible !important;
+    align-self: start;
+}
+
+/* ==========================================================
+   PRODUCT CARD
+========================================================== */
+
+.product-card,
+.special-list .gallery-single.fix {
+    position: relative;
+
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+
+    transition:
+        box-shadow 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.35s ease;
+}
+
+/* ==========================================================
+   PRODUCT IMAGE
+========================================================== */
+
+.product-card .image-wrapper {
+    position: relative;
+
+    width: 100%;
+    height: auto;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.product-card .image-wrapper img {
+    display: block;
+
+    width: 100%;
+    height: auto !important;
+
+    max-height: none !important;
+
+    object-fit: contain;
+
+    transition: transform 0.5s ease;
+}
+
+/* ==========================================================
+   PRODUCT INFORMATION
+========================================================== */
+
+.product-card .why-text {
+    padding: 1.4rem 1.5rem 1.6rem;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    width: 100%;
+    height: auto !important;
+
+    min-height: 0;
+    max-height: none !important;
+
+    overflow: visible !important;
+    overflow-wrap: anywhere;
+}
+
+.product-card .why-text h4 {
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-card .why-text p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+
+    flex: 1;
+
+    height: auto !important;
+    max-height: none !important;
+
+    margin-bottom: 0.8rem;
+
+    display: block;
+
+    overflow: visible !important;
+
+    -webkit-line-clamp: unset;
+    -webkit-box-orient: initial;
+}
+
+.product-card .why-text h5 {
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================
+   PRODUCT BUTTON
+========================================================== */
+
+.product-card .why-text .btn-warning {
+    background: var(--accent) !important;
+
+    border: none !important;
+    border-radius: 50px !important;
+
+    padding: 0.55rem 1.4rem !important;
+
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+
+    align-self: flex-start;
+    flex-shrink: 0;
+}
+
+.product-card .why-text .btn-warning:hover {
+    background: var(--accent-hover) !important;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 16px rgba(231, 76, 60, 0.3);
+}
+
+/* ==========================================================
+   PRODUCT CARD HOVER
+========================================================== */
+@media (hover: hover) and (pointer: fine) {
+
+    .special-list .special-grid.card-hovered {
+        z-index: 1 !important;
+    }
+
+    .product-card:hover {
+        transform: none;
+        box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+        border-color: rgba(231, 76, 60, 0.3);
+    }
+
+    .product-card:hover .image-wrapper img {
+        transform: scale(1.03);
+    }
+}
+
+/* ==========================================================
+   DISCOUNT BADGE
+========================================================== */
+
+.discount-symbol-3d {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    background: var(--accent);
+    color: #fff;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 800;
+    font-size: 1.15rem;
+
+    box-shadow: 0 6px 16px rgba(231, 76, 60, 0.4);
+
+    z-index: 2;
+
+    animation: percentJump 1.6s infinite ease-in-out;
+}
+
+@keyframes percentJump {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+.discount-amount {
+    display: inline-block;
+
+    background: rgba(231, 76, 60, 0.12);
+    color: var(--accent);
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    padding: 0.2rem 0.55rem;
+
+    border-radius: 50px;
+    margin-left: 0.4rem;
+
+    opacity: 0;
+    transform: translateX(-8px);
+
+    transition: all 0.25s ease;
+}
+
+.product-card:hover .discount-amount {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* ==========================================================
+   QUOTE SECTION
+========================================================== */
+
+.qt-box {
+    position: relative;
+
+    padding: 90px 0;
+
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+.qt-box::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    backdrop-filter: blur(4px);
+}
+
+.qt-box .container {
+    position: relative;
+    z-index: 2;
+}
+
+.qt-box .lead {
+    font-size: 1.55rem;
+    font-weight: 500;
+    font-style: italic;
+
+    color: #fff;
+
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.qt-box span.lead {
+    font-style: normal;
+    font-size: 1.05rem;
+    font-weight: 600;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    display: block;
+    margin-top: 1rem;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 767.98px) {
+
+    .menu-box {
+        padding: 60px 0 75px;
+    }
+
+    .heading-title h2 {
+        font-size: 1.9rem;
+    }
+
+    .discount-symbol-3d {
+        width: 38px;
+        height: 38px;
+        font-size: 1rem;
+    }
+
+    .special-list .special-grid {
+        height: auto !important;
+    }
+
+    .product-card {
+        height: auto !important;
+        max-height: none !important;
+    }
+
+    .product-card .image-wrapper img {
+        height: auto !important;
+    }
+
+    .product-card .why-text {
+        height: auto !important;
+        max-height: none !important;
+    }
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .product-card,
+    .product-card .image-wrapper img,
+    .special-menu .button-group button,
+    .product-card .btn-warning {
+        transition: none !important;
+    }
+
+    .discount-symbol-3d {
+        animation: none !important;
+    }
+}
+
+
+/* ==========================================================
+   KINGFOOD | MENU CARD LAYOUT FIX
+   Override legacy gallery overlay styles
+========================================================== */
+
+.menu-box .special-list .gallery-single.product-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: hidden;
+}
+
+.menu-box .special-list .product-card .image-wrapper {
+    position: relative;
+    display: block;
+    width: 100%;
+    flex: 0 0 auto;
+    overflow: hidden;
+}
+
+.menu-box .special-list .product-card .image-wrapper img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Disable old absolute overlay */
+.menu-box .special-list .product-card .why-text {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    transform: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    overflow: visible;
+}
+
+/* Keep original text colors and spacing */
+.menu-box .special-list .product-card .why-text h4,
+.menu-box .special-list .product-card .why-text p,
+.menu-box .special-list .product-card .why-text h5 {
+    color: var(--text-dark);
+}
+
+.menu-box .special-list .product-card .why-text p {
+    display: block;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+}
+
+/* Disable legacy hover overlay */
+.menu-box .special-list .product-card:hover .why-text {
+    bottom: auto;
+}

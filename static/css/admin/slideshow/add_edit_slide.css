@@ -1,0 +1,48 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+body { background: linear-gradient(to bottom, #fdfaf5, #f8f1e9); }
+    
+    .manage-section { padding: 70px 0; }
+    .manage-container {
+      background: white;
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: 0 12px 40px rgba(139, 69, 19, 0.08);
+      max-width: 1000px;
+      margin: auto;
+    }
+    .page-title {
+      font-weight: 700;
+      color: #4a2c0b;
+      margin-bottom: 0;
+    }
+    .form-label {
+      font-weight: 600;
+      color: #3d2109;
+    }
+    .save-btn {
+      background: linear-gradient(135deg, #8B4513, #A0522D);
+      border: none;
+      transition: all 0.3s;
+    }
+    .save-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(139, 69, 19, 0.3);
+    }
+    .image-preview {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      background: #f8f1e9;
+      margin-top: 10px;
+    }
+    .btn-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+  

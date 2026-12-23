@@ -1,0 +1,703 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Fast Food in Edmonton | Burgers, Pizza & More | Kingfood</title>
+    <link rel="shortcut icon" href="{% static 'images/favicon.ico' %}" type="image/x-icon">
+
+    <meta name="description"
+        content="Explore Kingfood's fast food selection in Edmonton, including burgers, chicken sandwiches, pizza, fries, fried chicken, shawarma and more. Discover our menu today.">
+
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <meta name="author" content="Kingfood">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="canonical"
+        href="https://kingfood.ca/fast-foods/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:site_name" content="Kingfood">
+    <meta property="og:title"
+        content="Fast Food in Edmonton | Burgers, Pizza & More | Kingfood">
+    <meta property="og:description"
+        content="Discover Kingfood's fast food selection in Edmonton, featuring burgers, pizza, chicken sandwiches, shawarma and more.">
+    <meta property="og:url"
+        content="https://kingfood.ca/fast-foods/">
+
+    <meta property="og:image"
+        content="https://kingfood.ca/static/images/cat_explanation/fast_foods/hamburger.webp">
+
+    <meta property="og:image:alt"
+        content="Kingfood fast food menu featuring burgers and other favorites">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title"
+        content="Fast Food in Edmonton | Kingfood">
+    <meta name="twitter:description"
+        content="Explore burgers, pizza, chicken, sandwiches and more at Kingfood in Edmonton.">
+    <meta name="twitter:image"
+        content="https://kingfood.ca/static/images/cat_explanation/fast_foods/hamburger.webp">
+
+    <link rel="stylesheet"
+        href="{% static 'css/cat_explanation/fast_foods.css' %}">
+
+    <!-- CollectionPage Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://kingfood.ca/fast-foods/#webpage",
+        "url": "https://kingfood.ca/fast-foods/",
+        "name": "Fast Food in Edmonton | Kingfood",
+        "description": "Explore Kingfood's fast food selection in Edmonton, including burgers, pizza, chicken sandwiches, fries, shawarma and more.",
+        "inLanguage": "en-CA",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Kingfood",
+            "url": "https://kingfood.ca/"
+        },
+        "about": {
+            "@type": "Thing",
+            "name": "Fast Food"
+        },
+        "breadcrumb": {
+            "@id": "https://kingfood.ca/fast-foods/#breadcrumb"
+        }
+    }
+    </script>
+
+    <!-- Breadcrumb Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://kingfood.ca/fast-foods/#breadcrumb",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kingfood.ca/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Fast Food",
+                "item": "https://kingfood.ca/fast-foods/"
+            }
+        ]
+    }
+    </script>
+
+    <!-- Fast Food Item List -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": "https://kingfood.ca/fast-food/",
+        "name": "Kingfood Fast Food Menu",
+        "description": "Fast food items available to explore at Kingfood in Edmonton.",
+        "numberOfItems": 15,
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+            {"@type":"ListItem","position":1,"name":"Hamburger","url":"https://kingfood.ca/food-details/hamburger/"},
+            {"@type":"ListItem","position":2,"name":"Cheeseburger","url":"https://kingfood.ca/food-details/cheeseburger/"},
+            {"@type":"ListItem","position":3,"name":"Chicken Burger","url":"https://kingfood.ca/food-details/chicken_burger/"},
+            {"@type":"ListItem","position":4,"name":"Double Burger","url":"https://kingfood.ca/food-details/double_burger/"},
+            {"@type":"ListItem","position":5,"name":"Chicken Sandwich","url":"https://kingfood.ca/food-details/chicken_sandwich/"},
+            {"@type":"ListItem","position":6,"name":"Hot Dog","url":"https://kingfood.ca/food-details/hot_dog/"},
+            {"@type":"ListItem","position":7,"name":"Pizza","url":"https://kingfood.ca/food-details/pizza/"},
+            {"@type":"ListItem","position":8,"name":"Pepperoni Pizza","url":"https://kingfood.ca/food-details/pepperoni_pizza/"},
+            {"@type":"ListItem","position":9,"name":"French Fries","url":"https://kingfood.ca/food-details/french_fries/"},
+            {"@type":"ListItem","position":10,"name":"Chicken Nuggets","url":"https://kingfood.ca/food-details/chicken_nuggets/"},
+            {"@type":"ListItem","position":11,"name":"Fried Chicken","url":"https://kingfood.ca/food-details/fried_chicken/"},
+            {"@type":"ListItem","position":12,"name":"Chicken Wings","url":"https://kingfood.ca/food-details/chicken_wings/"},
+            {"@type":"ListItem","position":13,"name":"Fish and Chips","url":"https://kingfood.ca/food-details/fish_and_chips/"},
+            {"@type":"ListItem","position":14,"name":"Shawarma","url":"https://kingfood.ca/food-details/shawarma/"},
+            {"@type":"ListItem","position":15,"name":"Submarine Sandwich","url":"https://kingfood.ca/food-details/submarine_sandwich/"}
+        ]
+    }
+    </script>
+
+</head>
+
+<body>
+
+    {% include 'site-process/include/header.html' %}
+
+    <main class="fast-food-page">
+
+        <section class="fast-food-content"
+                 aria-labelledby="fast-food-title">
+
+            <!-- HERO -->
+            <section class="fast-food-hero">
+
+                <div class="fast-food-hero-overlay"></div>
+
+                <div class="fast-food-hero-content">
+
+                    <span class="fast-food-hero-label">
+                        EXPLORE OUR FAST FOOD MENU
+                    </span>
+
+                    <h1 id="fast-food-title">
+                        Fast Food Favorites in Edmonton
+                    </h1>
+
+                    <p>
+                        Discover delicious fast food favorites at Kingfood,
+                        from juicy burgers and crispy chicken to classic pizza,
+                        sandwiches, and satisfying sides.
+                        Explore our selection of popular fast food dishes
+                        and find your next favorite.
+                    </p>
+
+                    <a href="#fast-food-list"
+                       class="fast-food-hero-button">
+                        Explore Fast Food
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- BREADCRUMB -->
+            <nav aria-label="Breadcrumb">
+                <ol class="fast-food-breadcrumb">
+                    <li>
+                        <a href="/">Home</a>
+                    </li>
+                    <li aria-current="page">
+                        Fast Food
+                    </li>
+                </ol>
+            </nav>
+
+            <!-- FOOD LIST -->
+            <section class="fast-food-list"
+                     id="fast-food-list"
+                     aria-label="Kingfood fast food menu">
+
+                <!-- 01 Hamburger -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/hamburger.webp' %}"
+                            alt="Classic hamburger with a beef patty, lettuce, tomato and fresh toppings"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Hamburger</h2>
+
+                        <p>
+                            A hamburger is one of the most popular fast food
+                            classics around the world. It features a seasoned
+                            beef patty served inside a soft bun, commonly
+                            accompanied by fresh lettuce, tomatoes, onions
+                            and flavorful sauces.
+                        </p>
+
+                        <a href="/food-details/hamburger/"
+                           class="fast-food-button"
+                           aria-label="Explore Hamburger">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 02 Cheeseburger -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/cheeseburger.webp' %}"
+                            alt="Classic cheeseburger with melted cheese and a seasoned beef patty"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Cheeseburger</h2>
+
+                        <p>
+                            A cheeseburger is a classic burger made with a
+                            seasoned beef patty topped with melted cheese.
+                            Served in a soft bun with fresh vegetables and
+                            delicious sauces, it is a favorite among burger
+                            lovers.
+                        </p>
+
+                        <a href="/food-details/cheeseburger/"
+                           class="fast-food-button"
+                           aria-label="Explore Cheeseburger">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 03 Chicken Burger -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/chicken_burger.webp' %}"
+                            alt="Chicken burger with a crispy chicken fillet and fresh lettuce"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Chicken Burger</h2>
+
+                        <p>
+                            A chicken burger is a delicious alternative to
+                            traditional beef burgers. It is prepared with a
+                            seasoned chicken fillet, which may be grilled or
+                            crispy fried, and served with fresh lettuce,
+                            tomatoes and flavorful sauces in a soft bun.
+                        </p>
+
+                        <a href="/food-details/chicken_burger/"
+                           class="fast-food-button"
+                           aria-label="Explore Chicken Burger">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 04 Double Burger -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/double_burger.webp' %}"
+                            alt="Double burger with two beef patties and melted cheese"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Double Burger</h2>
+
+                        <p>
+                            A double burger is a hearty version of the
+                            traditional hamburger, featuring two seasoned
+                            beef patties layered inside a soft bun. It is
+                            often topped with melted cheese, fresh vegetables
+                            and sauces for a satisfying meal.
+                        </p>
+
+                        <a href="/food-details/double_burger/"
+                           class="fast-food-button"
+                           aria-label="Explore Double Burger">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 05 Chicken Sandwich -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/chicken_sandwich.webp' %}"
+                            alt="Chicken sandwich with fresh vegetables, bread and sauce"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Chicken Sandwich</h2>
+
+                        <p>
+                            A chicken sandwich combines tender chicken with
+                            fresh bread and delicious toppings. Depending on
+                            the preparation, the chicken may be grilled or
+                            crispy fried and served with lettuce, tomatoes,
+                            cheese and flavorful sauces.
+                        </p>
+
+                        <a href="/food-details/chicken_sandwich/"
+                           class="fast-food-button"
+                           aria-label="Explore Chicken Sandwich">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 06 Hot Dog -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/hot_dog.webp' %}"
+                            alt="Classic hot dog in a soft bun with traditional toppings"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Hot Dog</h2>
+
+                        <p>
+                            A hot dog is a popular fast food made with a
+                            sausage served inside a soft, elongated bun.
+                            It is commonly topped with mustard, ketchup,
+                            onions and other condiments, creating a simple
+                            and flavorful meal.
+                        </p>
+
+                        <a href="/food-details/hot_dog/"
+                           class="fast-food-button"
+                           aria-label="Explore Hot Dog">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 07 Pizza -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/pizza.webp' %}"
+                            alt="Freshly baked pizza with tomato sauce, melted cheese and toppings"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Pizza</h2>
+
+                        <p>
+                            Pizza is a widely enjoyed dish made with a baked
+                            dough base topped with tomato sauce, melted cheese
+                            and a variety of ingredients. From classic cheese
+                            pizza to combinations with vegetables and meat,
+                            it offers many delicious possibilities.
+                        </p>
+
+                        <a href="/food-details/pizza/"
+                           class="fast-food-button"
+                           aria-label="Explore Pizza">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 08 Pepperoni Pizza -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/pepperoni_pizza.webp' %}"
+                            alt="Pepperoni pizza topped with sliced pepperoni and melted cheese"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Pepperoni Pizza</h2>
+
+                        <p>
+                            Pepperoni pizza is a classic pizza variety
+                            topped with slices of seasoned pepperoni and
+                            melted cheese. Its combination of savory toppings,
+                            tomato sauce and a freshly baked crust makes
+                            it a popular choice among pizza lovers.
+                        </p>
+
+                        <a href="/food-details/pepperoni_pizza/"
+                           class="fast-food-button"
+                           aria-label="Explore Pepperoni Pizza">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 09 French Fries -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/french_fries.webp' %}"
+                            alt="Golden crispy French fries made from potatoes"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>French Fries</h2>
+
+                        <p>
+                            French fries are one of the most popular fast
+                            food side dishes. They are prepared by cutting
+                            potatoes into strips and frying them until golden
+                            and crispy. Often served with ketchup or other
+                            dipping sauces, they pair perfectly with burgers
+                            and sandwiches.
+                        </p>
+
+                        <a href="/food-details/french_fries/"
+                           class="fast-food-button"
+                           aria-label="Explore French Fries">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 10 Chicken Nuggets -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/chicken_nuggets.webp' %}"
+                            alt="Golden crispy chicken nuggets served with dipping sauce"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Chicken Nuggets</h2>
+
+                        <p>
+                            Chicken nuggets are bite-sized pieces of chicken
+                            coated in seasoned breading and cooked until
+                            golden and crispy. They are commonly served with
+                            dipping sauces such as barbecue, ketchup or
+                            honey mustard.
+                        </p>
+
+                        <a href="/food-details/chicken_nuggets/"
+                           class="fast-food-button"
+                           aria-label="Explore Chicken Nuggets">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 11 Fried Chicken -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/fried_chicken.webp' %}"
+                            alt="Crispy fried chicken pieces with a golden seasoned coating"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Fried Chicken</h2>
+
+                        <p>
+                            Fried chicken is a popular fast food dish prepared
+                            by coating chicken pieces in seasoned flour or
+                            breading before frying. Its crispy exterior and
+                            flavorful seasoning make it a well-known favorite
+                            enjoyed in many different cuisines.
+                        </p>
+
+                        <a href="/food-details/fried_chicken/"
+                           class="fast-food-button"
+                           aria-label="Explore Fried Chicken">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 12 Chicken Wings -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/chicken_wings.webp' %}"
+                            alt="Chicken wings coated with a flavorful sauce"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Chicken Wings</h2>
+
+                        <p>
+                            Chicken wings are a popular fast food choice
+                            prepared with seasoned chicken wings cooked
+                            until tender and flavorful. They are often
+                            served with a variety of sauces, including
+                            barbecue, buffalo and garlic-based flavors.
+                        </p>
+
+                        <a href="/food-details/chicken_wings/"
+                           class="fast-food-button"
+                           aria-label="Explore Chicken Wings">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 13 Fish and Chips -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/fish_and_chips.webp' %}"
+                            alt="Traditional fish and chips with golden battered fish and crispy fries"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Fish and Chips</h2>
+
+                        <p>
+                            Fish and chips is a traditional British dish
+                            featuring battered fish served with crispy
+                            potato fries. The fish is typically coated
+                            in a light batter and fried until golden,
+                            creating a popular combination often enjoyed
+                            with tartar sauce and lemon.
+                        </p>
+
+                        <a href="/food-details/fish_and_chips/"
+                           class="fast-food-button"
+                           aria-label="Explore Fish and Chips">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 14 Shawarma -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/shawarma.webp' %}"
+                            alt="Shawarma wrap filled with seasoned meat and fresh vegetables"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Shawarma</h2>
+
+                        <p>
+                            Shawarma is a popular Middle Eastern street food
+                            made with seasoned meat traditionally cooked on
+                            a rotating spit. Thin slices of meat are served
+                            inside flatbread or wraps with fresh vegetables,
+                            pickles and flavorful sauces.
+                        </p>
+
+                        <a href="/food-details/shawarma/"
+                           class="fast-food-button"
+                           aria-label="Explore Shawarma">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 15 Submarine Sandwich -->
+                <article class="fast-food-item">
+                    <div class="fast-food-image">
+                        <img
+                            src="{% static 'images/cat_explanation/fast_foods/submarine_sandwich.webp' %}"
+                            alt="Submarine sandwich filled with meat, cheese and fresh vegetables"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
+                    </div>
+
+                    <div class="fast-food-info">
+                        <h2>Submarine Sandwich</h2>
+
+                        <p>
+                            A submarine sandwich, also known as a sub,
+                            is made with a long roll of bread filled with
+                            a variety of ingredients. Common fillings
+                            include sliced meat, cheese, fresh vegetables
+                            and sauces, making it a versatile and satisfying
+                            sandwich option.
+                        </p>
+
+                        <a href="/food-details/submarine_sandwich/"
+                           class="fast-food-button"
+                           aria-label="Explore Submarine Sandwich">
+                            View Item
+                        </a>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- SEO CONTENT -->
+            <section class="fast-food-description"
+                     aria-labelledby="fast-food-description-title">
+
+                <h2 id="fast-food-description-title">
+                    Discover Fast Food Favorites at Kingfood in Edmonton
+                </h2>
+
+                <p>
+                    Looking for popular fast food options in Edmonton?
+                    Kingfood brings together a variety of familiar favorites,
+                    including hamburgers, cheeseburgers, chicken sandwiches,
+                    pizza, crispy fries and flavorful shawarma.
+                </p>
+
+                <p>
+                    Whether you enjoy a classic burger, a freshly prepared
+                    sandwich or a delicious pizza, our fast food selection
+                    makes it easy to explore different dishes in one place.
+                    Browse the menu above to discover individual food items
+                    and learn more about each selection.
+                </p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    {% include 'site-process/include/footer.html' %}
+<script src="{% static 'js/jquery-3.2.1.min.js' %}"></script>
+<script src="{% static 'js/popper.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.superslides.min.js' %}"></script>
+<script src="{% static 'js/images-loded.min.js' %}"></script>
+<script src="{% static 'js/isotope.min.js' %}"></script>
+<script src="{% static 'js/baguetteBox.min.js' %}"></script>
+<script src="{% static 'js/form-validator.min.js' %}"></script>
+
+<script src="{% static 'js/custom.js' %}"></script>
+<script src="{% static 'site-process/landing_overlay.js' %}"></script>
+</body>
+</html>

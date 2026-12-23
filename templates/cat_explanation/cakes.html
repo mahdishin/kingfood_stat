@@ -1,0 +1,435 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Traditional Cakes & American Cakes in Edmonton | Kingfood</title>
+    <link rel="shortcut icon" href="{% static 'images/favicon.ico' %}" type="image/x-icon">
+
+    <meta name="description"
+        content="Explore traditional Persian cakes and popular American cakes at Kingfood, from Yazdi Cake and Saffron Cake to Chocolate Cake, Red Velvet and Carrot Cake.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Kingfood">
+    <meta name="theme-color" content="#6f4329">
+
+    <link rel="canonical" href="https://kingfood.ca/cakes/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:site_name" content="Kingfood">
+    <meta property="og:title" content="Traditional Cakes & American Cakes in Edmonton | Kingfood">
+    <meta property="og:description"
+        content="Discover Persian favorites and classic American cakes at Kingfood, including Yazdi Cake, Saffron Cake, Chocolate Cake and Red Velvet Cake.">
+    <meta property="og:url" content="https://kingfood.ca/cakes/">
+    <meta property="og:image" content="https://kingfood.ca/static/images/cat_explanation/cakes/yazdi_cake.webp">
+    <meta property="og:image:alt" content="Traditional Persian Yazdi Cake">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Traditional Cakes & American Cakes | Kingfood">
+    <meta name="twitter:description"
+        content="Explore Persian cakes and classic American cakes at Kingfood.">
+    <meta name="twitter:image" content="https://kingfood.ca/static/images/cat_explanation/cakes/yazdi_cake.webp">
+
+    <link rel="stylesheet" href="{% static 'css/cat_explanation/cakes.css' %}">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://kingfood.ca/cakes/#webpage",
+        "url": "https://kingfood.ca/cakes/",
+        "name": "Traditional Cakes and American Cakes | Kingfood",
+        "description": "Explore traditional Persian cakes and popular American cake varieties.",
+        "inLanguage": "en-CA",
+        "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://kingfood.ca/#website",
+            "name": "Kingfood",
+            "url": "https://kingfood.ca/"
+        },
+        "about": {
+            "@type": "Thing",
+            "name": "Cakes and Baking"
+        },
+        "breadcrumb": {
+            "@id": "https://kingfood.ca/cakes/#breadcrumb"
+        }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://kingfood.ca/cakes/#breadcrumb",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kingfood.ca/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Cakes",
+                "item": "https://kingfood.ca/cakes/"
+            }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": "https://kingfood.ca/cakes/#cake-list",
+        "name": "Persian and American and Canadian Cakes",
+        "description": "A collection of traditional Persian cakes and popular American cakes.",
+        "numberOfItems": 12,
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+            {"@type":"ListItem","position":1,"name":"Yazdi Cake","url":"https://kingfood.ca/food-details/yazdi-cake/"},
+            {"@type":"ListItem","position":2,"name":"Saffron Cake","url":"https://kingfood.ca/food-details/saffron-cake/"},
+            {"@type":"ListItem","position":3,"name":"Walnut Cake","url":"https://kingfood.ca/food-details/walnut-cake/"},
+            {"@type":"ListItem","position":4,"name":"Cardamom Cake","url":"https://kingfood.ca/food-details/cardamom-cake/"},
+            {"@type":"ListItem","position":5,"name":"Marble Cake","url":"https://kingfood.ca/food-details/marble-cake/"},
+            {"@type":"ListItem","position":6,"name":"Apple Cinnamon Cake","url":"https://kingfood.ca/food-details/apple-cinnamon-cake/"},
+            {"@type":"ListItem","position":7,"name":"Chocolate Cake","url":"https://kingfood.ca/food-details/chocolate-cake/"},
+            {"@type":"ListItem","position":8,"name":"Pound Cake","url":"https://kingfood.ca/food-details/pound-cake/"},
+            {"@type":"ListItem","position":9,"name":"Red Velvet Cake","url":"https://kingfood.ca/food-details/red-velvet-cake/"},
+            {"@type":"ListItem","position":10,"name":"Coffee Cake","url":"https://kingfood.ca/food-details/coffee-cake/"}, 
+            {"@type":"ListItem","position":11,"name":"Butter Tart Cake","url":"https://kingfood.ca/food-details/butter-tart-cake/"},
+            {"@type":"ListItem","position":12,"name":"Maple Cake","url":"https://kingfood.ca/food-details/maple-cake/"},
+            {"@type":"ListItem","position":13,"name":"Nanaimo Bar Cake","url":"https://kingfood.ca/food-details/nanaimo-bar-cake/"},
+            {"@type":"ListItem","position":14,"name":"Saskatoon Berry Cake","url":"https://kingfood.ca/food-details/saskatoon-berry-cake/"},
+
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    {% include 'site-process/include/header.html' %}
+
+    <main class="cake-page">
+        <section class="cake-content" aria-labelledby="cake-page-title">
+
+            <section class="cake-hero">
+                <div class="cake-hero-overlay"></div>
+                <div class="cake-hero-content">
+                    <span class="cake-hero-label">A LITTLE SOMETHING SWEET</span>
+                    <h1 id="cake-page-title">Persian &amp; American Cakes</h1>
+                    <p>
+                        Explore a delicious collection of traditional Persian cakes
+                        and much-loved American classics, each with its own aroma,
+                        texture, and character.
+                    </p>
+                    <a href="#cake-list" class="cake-hero-button">Explore Our Cakes</a>
+                </div>
+            </section>
+
+            <header class="cake-header">
+                <h2>Discover Our Cake Collection</h2>
+                <p>
+                    From fragrant cakes flavored with saffron and cardamom to
+                    rich chocolate favorites, discover sweet treats from two
+                    baking traditions.
+                </p>
+            </header>
+
+            <div class="cake-list" id="cake-list">
+
+                <!-- 01. Yazdi Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/yazdi_cake.webp' %}"
+                             alt="Traditional Persian Yazdi Cake with cardamom and rosewater"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Yazdi Cake</h2>
+                        <p>
+                            Yazdi Cake is a traditional Iranian mini cake known for its soft texture and delicate sweetness.
+                            It is commonly flavored with cardamom and rosewater, with a lightly golden surface.
+                            Often topped with sesame seeds, this classic treat is especially popular with tea.
+                        </p>
+                        <a href="/food-details/yazdi-cake/" class="cake-button" aria-label="View Yazdi Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 02. Saffron Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/saffron_cake.webp' %}"
+                             alt="Persian saffron cake with a golden color and aromatic flavor"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Saffron Cake</h2>
+                        <p>
+                            Saffron Cake is a fragrant cake inspired by one of the most distinctive ingredients in Persian cooking.
+                            Saffron gives the crumb its beautiful golden color and a gentle floral aroma.
+                            It is often paired with rosewater or cardamom for a warmly aromatic dessert.
+                        </p>
+                        <a href="/food-details/saffron-cake/" class="cake-button" aria-label="View Saffron Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 03. Walnut Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/walnut_cake.webp' %}"
+                             alt="Homemade walnut cake with chopped walnuts"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Walnut Cake</h2>
+                        <p>
+                            Walnut Cake is a comforting bake with a tender crumb and the rich, earthy taste of walnuts.
+                            Chopped walnuts add a pleasant crunch and depth to every slice.
+                            It is a lovely choice alongside tea or coffee.
+                        </p>
+                        <a href="/food-details/walnut-cake/" class="cake-button" aria-label="View Walnut Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 04. Cardamom Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/cardamom_cake.webp' %}"
+                             alt="Persian-style cardamom cake with a soft golden crumb"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Cardamom Cake</h2>
+                        <p>
+                            Cardamom Cake highlights the sweet, warming fragrance of ground cardamom.
+                            Its soft texture and delicate spice make it flavorful without being too heavy.
+                            This aromatic cake pairs beautifully with a cup of freshly brewed tea.
+                        </p>
+                        <a href="/food-details/cardamom-cake/" class="cake-button" aria-label="View Cardamom Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 05. Marble Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/marble_cake.webp' %}"
+                             alt="Two-color marble cake with vanilla and chocolate swirls"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Marble Cake</h2>
+                        <p>
+                            Marble Cake, also known as Zebra Cake, brings vanilla and chocolate batters together in one bake.
+                            Its characteristic swirled pattern creates a different design in every slice.
+                            The cake combines a gentle vanilla flavor with rich cocoa notes.
+                        </p>
+                        <a href="/food-details/marble-cake/" class="cake-button" aria-label="View Marble Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 06. Apple Cinnamon Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/apple_cinnamon_cake.webp' %}"
+                             alt="Apple cinnamon cake with tender apple pieces and warm spices"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Apple Cinnamon Cake</h2>
+                        <p>
+                            Apple Cinnamon Cake combines pieces of apple with the warm aroma of cinnamon.
+                            The fruit helps create a moist, tender crumb with naturally sweet and gently spiced flavors.
+                            It is a comforting cake to enjoy during cool afternoons.
+                        </p>
+                        <a href="/food-details/apple-cinnamon-cake/" class="cake-button" aria-label="View Apple Cinnamon Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 07. Chocolate Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/chocolate_cake.webp' %}"
+                             alt="Rich American-style chocolate cake"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Chocolate Cake</h2>
+                        <p>
+                            Chocolate Cake is a classic dessert loved for its deep cocoa flavor and soft, tender texture.
+                            It can be layered with chocolate frosting or finished with a smooth chocolate glaze.
+                            Each slice offers a rich treat for anyone who enjoys chocolate desserts.
+                        </p>
+                        <a href="/food-details/chocolate-cake/" class="cake-button" aria-label="View Chocolate Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 08. Pound Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/pound_cake.webp' %}"
+                             alt="Classic American pound cake with a golden crust"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Pound Cake</h2>
+                        <p>
+                            Pound Cake is a traditional American-style butter cake known for its fine, close crumb.
+                            Its simple ingredients create a rich buttery flavor and a lightly golden crust.
+                            It is delicious served plain or with fresh fruit and a little cream.
+                        </p>
+                        <a href="/food-details/pound-cake/" class="cake-button" aria-label="View Pound Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 09. Red Velvet Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/red_velvet_cake.webp' %}"
+                             alt="Red velvet cake with cream cheese frosting"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Red Velvet Cake</h2>
+                        <p>
+                            Red Velvet Cake is recognized by its striking red color and soft, velvety crumb.
+                            Its mild cocoa notes are traditionally balanced with a lightly tangy cream cheese frosting.
+                            The result is a distinctive cake with a smooth texture and balanced sweetness.
+                        </p>
+                        <a href="/food-details/red-velvet-cake/" class="cake-button" aria-label="View Red Velvet Cake">View Cake</a>
+                    </div>
+                </article>
+
+                <!-- 12. Coffee Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/coffee_cake.webp' %}"
+                             alt="American coffee cake with cinnamon crumb topping"
+                             loading="lazy">
+                    </div>
+                    <div class="cake-info">
+                        <h2>Coffee Cake</h2>
+                        <p>
+                            American Coffee Cake is a soft cake traditionally served alongside a cup of coffee.
+                            It often features a cinnamon-sugar swirl or a crumbly streusel topping.
+                            Despite its name, the cake is usually flavored with cinnamon and vanilla rather than coffee.
+                        </p>
+                        <a href="/food-details/coffee-cake/" class="cake-button" aria-label="View Coffee Cake">View Cake</a>
+                    </div>
+                </article>
+                <!-- 13. Butter Tart Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/butter_tart_cake.webp' %}"
+                            alt="Canadian Butter Tart Cake with buttery brown sugar and caramel flavor"
+                            loading="lazy">
+                    </div>
+
+                    <div class="cake-info">
+                        <h2>Butter Tart Cake</h2>
+                        <p>
+                            Butter Tart Cake is inspired by the famous Canadian butter tart dessert.
+                            It brings together a rich buttery flavor with brown sugar and sweet caramel notes.
+                            This comforting cake offers a delicious twist on a beloved Canadian treat.
+                        </p>
+                        <a href="/food-details/butter-tart-cake/"
+                        class="cake-button"
+                        aria-label="View Butter Tart Cake">
+                            View Cake
+                        </a>
+                    </div>
+                </article>
+
+
+                <!-- 14. Maple Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/maple_cake.webp' %}"
+                            alt="Canadian maple cake flavored with sweet maple syrup"
+                            loading="lazy">
+                    </div>
+
+                    <div class="cake-info">
+                        <h2>Maple Cake</h2>
+                        <p>
+                            Maple Cake features the distinctive sweetness and warm aroma of Canadian maple syrup.
+                            Its flavor is gently sweet with rich, caramel-like notes.
+                            This classic-inspired bake is a lovely addition to a Canadian-style dessert menu.
+                        </p>
+                        <a href="/food-details/maple-cake/"
+                        class="cake-button"
+                        aria-label="View Maple Cake">
+                            View Cake
+                        </a>
+                    </div>
+                </article>
+
+
+                <!-- 15. Nanaimo Bar Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/nanaimo_bar_cake.webp' %}"
+                            alt="Nanaimo Bar Cake inspired by the Canadian dessert with chocolate, cream and coconut biscuit layers"
+                            loading="lazy">
+                    </div>
+
+                    <div class="cake-info">
+                        <h2>Nanaimo Bar Cake</h2>
+                        <p>
+                            Nanaimo Bar Cake takes inspiration from the famous Canadian Nanaimo bar.
+                            It combines layers of chocolate, smooth cream filling, and a coconut biscuit base.
+                            This dessert-inspired cake brings the familiar flavors of the Canadian classic into a new form.
+                        </p>
+                        <a href="/food-details/nanaimo-bar-cake/"
+                        class="cake-button"
+                        aria-label="View Nanaimo Bar Cake">
+                            View Cake
+                        </a>
+                    </div>
+                </article>
+
+
+                <!-- 16. Saskatoon Berry Cake -->
+                <article class="cake-item">
+                    <div class="cake-image">
+                        <img src="{% static 'images/cat_explanation/cakes/saskatoon_berry_cake.webp' %}"
+                            alt="Canadian Saskatoon Berry Cake made with sweet Saskatoon berries"
+                            loading="lazy">
+                    </div>
+
+                    <div class="cake-info">
+                        <h2>Saskatoon Berry Cake</h2>
+                        <p>
+                            Saskatoon Berry Cake features Saskatoon berries, a fruit well known in parts of Canada.
+                            The berries add a naturally fruity flavor and a gentle sweetness to the cake.
+                            Similar berries can also be used to create a delicious version of this Canadian-inspired dessert.
+                        </p>
+                        <a href="/food-details/saskatoon-berry-cake/"
+                        class="cake-button"
+                        aria-label="View Saskatoon Berry Cake">
+                            View Cake
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    {% include 'site-process/include/footer.html' %}
+    <script src="{% static 'js/jquery-3.2.1.min.js' %}"></script>
+<script src="{% static 'js/popper.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.superslides.min.js' %}"></script>
+<script src="{% static 'js/images-loded.min.js' %}"></script>
+<script src="{% static 'js/isotope.min.js' %}"></script>
+<script src="{% static 'js/baguetteBox.min.js' %}"></script>
+<script src="{% static 'js/form-validator.min.js' %}"></script>
+
+<script src="{% static 'js/custom.js' %}"></script>
+<script src="{% static 'site-process/landing_overlay.js' %}"></script>
+</body>
+</html>

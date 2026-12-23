@@ -1,0 +1,517 @@
+
+/* =========================================
+   KINGFOOD - FAST FOOD PAGE
+   Modern Fast Food Editorial Design
+========================================= */
+
+.fast-food-page {
+    --ff-accent: #e87524;
+    --ff-accent-dark: #c85c16;
+    --ff-text: #292526;
+    --ff-muted: #777174;
+    --ff-border: #ded8da;
+    --ff-surface: #ffffff;
+
+    width: 100%;
+    color: var(--ff-text);
+    background: transparent;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.fast-food-page *,
+.fast-food-page *::before,
+.fast-food-page *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.fast-food-content {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+    padding: 55px 0 75px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.fast-food-header {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.fast-food-header h1 {
+    margin: 0 0 20px;
+    color: var(--ff-text);
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.25;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.fast-food-header p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: var(--ff-muted);
+    font-size: 16px;
+    line-height: 2;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   FOOD LIST
+========================================= */
+
+.fast-food-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+/* =========================================
+   FOOD ITEM
+========================================= */
+
+.fast-food-item {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: 42px;
+
+    width: 100%;
+    padding: 36px 0;
+
+    border-bottom: 1px dashed var(--ff-border);
+
+    position: relative;
+}
+
+.fast-food-item:first-child {
+    padding-top: 0;
+}
+
+.fast-food-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+
+/* =========================================
+   FOOD IMAGE
+========================================= */
+
+.fast-food-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #f3eff0;
+    position: relative;
+}
+
+.fast-food-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    transition:
+        transform 0.65s cubic-bezier(.2, .7, .3, 1),
+        filter 0.4s ease;
+}
+
+.fast-food-item:hover .fast-food-image img {
+    transform: scale(1.045);
+}
+
+
+/* =========================================
+   FOOD INFORMATION
+========================================= */
+
+.fast-food-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+}
+
+.fast-food-info h2 {
+    position: relative;
+
+    margin: 0 0 17px;
+    padding-bottom: 13px;
+
+    color: var(--ff-text);
+    font-size: clamp(23px, 2.5vw, 29px);
+    line-height: 1.35;
+    font-weight: 800;
+}
+
+.fast-food-info h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 55px;
+    height: 3px;
+
+    background: var(--ff-accent);
+    border-radius: 10px;
+}
+
+.fast-food-info p {
+    margin: 0 0 23px;
+
+    color: var(--ff-muted);
+    font-size: 15px;
+    line-height: 2;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   VIEW ITEM BUTTON
+========================================= */
+
+.fast-food-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-width: 145px;
+    min-height: 46px;
+    padding: 11px 22px;
+
+    color: #ffffff !important;
+    background: var(--ff-accent);
+
+    border: 1px solid var(--ff-accent);
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.fast-food-button:hover {
+    background: var(--ff-accent-dark);
+    border-color: var(--ff-accent-dark);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 18px rgba(232, 117, 36, 0.2);
+}
+
+.fast-food-button:focus-visible {
+    outline: 3px solid rgba(232, 117, 36, 0.3);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    .fast-food-content {
+        width: 90%;
+        padding: 45px 0 60px;
+    }
+
+    .fast-food-item {
+        gap: 25px;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        padding: 30px 0;
+    }
+
+    .fast-food-image {
+        height: 235px;
+    }
+
+    .fast-food-info h2 {
+        font-size: 23px;
+    }
+
+    .fast-food-info p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .fast-food-content {
+        width: 91%;
+        padding: 35px 0 45px;
+    }
+
+    .fast-food-header {
+        margin-bottom: 38px;
+    }
+
+    .fast-food-header h1 {
+        font-size: 29px;
+        letter-spacing: -0.5px;
+        margin-bottom: 14px;
+    }
+
+    .fast-food-header p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .fast-food-item {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 28px 0;
+    }
+
+    .fast-food-image {
+        height: 235px;
+        border-radius: 13px;
+    }
+
+    .fast-food-info h2 {
+        font-size: 24px;
+        margin-bottom: 14px;
+    }
+
+    .fast-food-info p {
+        font-size: 14px;
+        line-height: 1.95;
+        margin-bottom: 18px;
+    }
+
+    .fast-food-button {
+        min-height: 44px;
+        min-width: 135px;
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .fast-food-image {
+        height: 205px;
+    }
+
+    .fast-food-info h2 {
+        font-size: 21px;
+    }
+
+    .fast-food-header h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fast-food-page *,
+    .fast-food-page *::before,
+    .fast-food-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+
+/* =========================================
+   FAST FOOD HERO
+========================================= */
+
+.fast-food-hero {
+    position: relative;
+    min-height: 430px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 20px;
+    margin-bottom: 55px;
+
+    background-image: url("/static/images/cat_explanation/fast_foods/hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* Dark overlay */
+
+.fast-food-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(25, 13, 7, 0.82),
+        rgba(25, 13, 7, 0.48),
+        rgba(25, 13, 7, 0.18)
+    );
+    transition: background 0.4s ease;
+}
+
+
+/* Hero content */
+
+.fast-food-hero-content {
+    width: min(900px, 88%);
+    padding: 75px 0;
+    color: #fff;
+    text-align: left;
+}
+
+.fast-food-hero-label {
+    display: inline-block;
+    color: #ffd2ad;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.fast-food-hero h1 {
+    color: #fff;
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 0 0 20px;
+}
+
+.fast-food-hero p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0 0 28px;
+}
+
+.fast-food-hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 27px;
+    border-radius: 8px;
+    background: #e87524;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.fast-food-hero-button:hover {
+    background: #c85c16;
+    transform: translateY(-3px);
+    color: #fff;
+}
+
+
+/* Image hover effect */
+
+.fast-food-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: inherit;
+    background-position: inherit;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: transform 0.7s ease;
+}
+
+.fast-food-hero:hover::before {
+    transform: scale(1.06);
+}
+
+.fast-food-hero:hover .fast-food-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(25, 13, 7, 0.88),
+        rgba(25, 13, 7, 0.55),
+        rgba(25, 13, 7, 0.25)
+    );
+}
+
+
+/* =========================================
+   HERO - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .fast-food-hero {
+        min-height: 370px;
+        border-radius: 13px;
+        margin-bottom: 35px;
+    }
+
+    .fast-food-hero-content {
+        width: 88%;
+        padding: 55px 0;
+    }
+
+    .fast-food-hero h1 {
+        font-size: 34px;
+    }
+
+    .fast-food-hero p {
+        font-size: 15px;
+    }
+}
+
+
+/* =========================================
+   HERO - REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fast-food-hero::before,
+    .fast-food-hero-overlay,
+    .fast-food-hero-button {
+        transition: none;
+    }
+
+}

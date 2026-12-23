@@ -1,0 +1,185 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+/* Contact page: contact cards, opening hours and support
+   buttons. The shared page hero (.all-page-title /
+   .page-breadcrumb) and #back-to-top are styled globally in
+   style.css and css/site-process/include/footer.css. */
+
+:root {
+  --bg: #f5f5f7;
+  --card: rgba(255, 255, 255, 0.8);
+  --ink: #1a1a1a;
+  --ink-2: #555;
+  --ink-3: #888;
+  --border: rgba(0, 0, 0, 0.07);
+  --radius: 18px;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.contact-box {
+  background: var(--bg);
+  padding: 70px 0 90px;
+}
+
+.heading-title h2 {
+  font-weight: 800;
+  font-size: 2.2rem;
+  letter-spacing: -0.4px;
+}
+
+.heading-title p {
+  color: var(--ink-2);
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+.kf-card {
+  background: var(--card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.75rem 1.8rem;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.kf-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.1);
+}
+
+.kf-card h4 {
+  font-weight: 800;
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.2px;
+}
+
+.kf-card h5 {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent);
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 1rem;
+  font-size: 0.98rem;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+.contact-item i {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 10px;
+  background: rgba(231, 76, 60, 0.1);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.contact-item a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.contact-item strong {
+  color: var(--ink);
+}
+
+.contact-box .hours-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--ink-2);
+}
+
+.contact-box .hours-list li span:first-child,
+.contact-box .hours-list .day {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.contact-box .hours-list .closed {
+  font-weight: 600;
+}
+
+.support-desc {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 1.4rem;
+}
+
+.btn-ticket,
+.btn-tickets {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.btn-ticket {
+  background: var(--accent);
+  color: #fff !important;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(231, 76, 60, 0.25);
+}
+
+.btn-ticket:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(231, 76, 60, 0.3);
+  color: #fff !important;
+}
+
+.btn-tickets {
+  background: transparent;
+  color: var(--ink-2) !important;
+  border: 1.5px solid var(--border);
+  padding: 0.65rem 1.4rem;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.btn-tickets:hover {
+  border-color: var(--ink);
+  color: var(--ink) !important;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+@media (max-width: 768px) {
+  .btn-tickets {
+    margin-left: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn-ticket {
+    display: flex;
+    justify-content: center;
+  }
+}

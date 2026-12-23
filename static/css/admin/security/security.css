@@ -1,0 +1,362 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+:root {
+      --primary: #1e3a8a;
+      --primary-light: #3b82f6;
+      --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --bg: #f1f5f9;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 8px 30px rgba(15, 23, 42, 0.1);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1140px;
+    }
+
+    .card {
+      border: none;
+      border-radius: var(--radius);
+      background: var(--card-bg);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.75rem;
+      overflow: hidden;
+      transition: box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card-header {
+      background: var(--primary-gradient);
+      color: white;
+      font-weight: 600;
+      padding: 1.1rem 1.5rem;
+      border-bottom: none;
+      letter-spacing: 0.01em;
+    }
+
+    .card-header small {
+      opacity: 0.85;
+      font-weight: 400;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45em 1.15em;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .status-badge.locked {
+      background: #fef2f2;
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+
+    .status-badge.unlocked {
+      background: #f0fdf4;
+      color: var(--success);
+      border: 1px solid #bbf7d0;
+    }
+
+    .form-label {
+      font-weight: 600;
+      color: #1e293b;
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .form-control, .form-select {
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      padding: 0.65rem 1rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus, .form-select:focus {
+      border-color: var(--primary-light);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+
+    .btn {
+      border-radius: 10px;
+      padding: 0.65rem 1.4rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: all 0.2s ease;
+    }
+
+    .btn-sm {
+      padding: 0.4rem 0.9rem;
+      font-size: 0.85rem;
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      border-color: var(--danger);
+    }
+
+    .btn-danger:hover {
+      background: #b91c1c;
+      border-color: #b91c1c;
+    }
+
+    .btn-success {
+      background: var(--success);
+      border-color: var(--success);
+    }
+
+    .btn-success:hover {
+      background: #15803d;
+      border-color: #15803d;
+    }
+
+    .btn-primary {
+      background: var(--primary-light);
+      border-color: var(--primary-light);
+    }
+
+    .btn-primary:hover {
+      background: #2563eb;
+      border-color: #2563eb;
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .divider {
+      border-top: 1px solid var(--border);
+      margin: 1.25rem 0;
+    }
+
+    .log-list {
+      max-height: 420px;
+      overflow-y: auto;
+    }
+
+    .list-group-item {
+      border-left: 4px solid transparent;
+      transition: all 0.2s ease;
+      padding: 1rem 1.5rem;
+    }
+
+    .list-group-item:hover {
+      background-color: #f8fafc;
+      border-left-color: var(--primary-light);
+    }
+
+    .bulk-toolbar {
+      padding: 14px 24px;
+      border-bottom: 1px solid var(--border);
+      background: #f8fafc;
+    }
+
+    .bulk-toolbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      width: 100%;
+      flex-wrap: wrap;
+    }
+
+    .bulk-toolbar .form-check {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .bulk-toolbar .form-check-input {
+      margin: 0;
+      cursor: pointer;
+      width: 17px;
+      height: 17px;
+    }
+
+    .bulk-toolbar .form-check-label {
+      cursor: pointer;
+      user-select: none;
+      font-weight: 500;
+    }
+
+    .bulk-toolbar .bulk-action-select {
+      width: 190px;
+      min-width: 160px;
+      flex-shrink: 0;
+    }
+
+    .bulk-toolbar .bulk-apply-btn {
+      min-width: 90px;
+      flex-shrink: 0;
+    }
+
+    .bulk-toolbar .selected-count {
+      margin-left: 4px;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .activity-checkbox,
+    #selectAllActivities {
+      width: 17px;
+      height: 17px;
+      cursor: pointer;
+    }
+
+    #applyBulkAction:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+    }
+
+    .table {
+      margin-bottom: 0;
+    }
+
+    .table th {
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-muted);
+      border-bottom-width: 1px;
+    }
+
+    .table td {
+      vertical-align: middle;
+    }
+
+    .table-hover tbody tr:hover {
+      background-color: #f8fafc;
+    }
+
+    .bg-warning-subtle {
+      background-color: #fffbeb !important;
+    }
+
+    details summary {
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details summary .fa-chevron-right {
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary .fa-chevron-right {
+      transform: rotate(90deg);
+    }
+
+    details summary:hover {
+      background-color: #f1f5f9 !important;
+    }
+
+    .pulse-badge {
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+
+    .verify-alert {
+      background: linear-gradient(90deg, #f8fafc 0%, #f1f5f9 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .empty-state {
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state i {
+      opacity: 0.4;
+    }
+
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .page-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .page-title i {
+      color: var(--primary-light);
+    }
+
+    @media (max-width: 768px) {
+      .bulk-toolbar {
+        padding: 12px 16px;
+      }
+
+      .bulk-toolbar-inner {
+        justify-content: flex-start;
+      }
+
+      .bulk-toolbar .bulk-action-select {
+        width: 100%;
+        max-width: 220px;
+      }
+
+      .bulk-toolbar .selected-count {
+        margin-left: auto;
+      }
+
+      .page-title {
+        font-size: 1.35rem;
+      }
+    }
+  

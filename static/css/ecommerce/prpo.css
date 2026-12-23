@@ -1,0 +1,70 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+/* Privacy policy page (prpo). */
+
+.privacy-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px 45px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  line-height: 1.85;
+  border: 1px solid #f0f0f0;
+}
+.privacy-card h4 {
+  color: #d60c05;
+  font-weight: 700;
+  margin-top: 35px;
+  margin-bottom: 14px;
+  padding-left: 14px;
+  border-left: 5px solid #e74c3c;
+  font-size: 1.25rem;
+}
+.privacy-card h4:first-of-type {
+  margin-top: 10px;
+}
+.privacy-card p,
+.privacy-card li {
+  color: #444;
+  font-size: 1.02rem;
+}
+.privacy-card ul {
+  padding-left: 22px;
+  margin-bottom: 10px;
+}
+.privacy-card li {
+  margin-bottom: 6px;
+}
+.alert-email {
+  background: linear-gradient(135deg, #fff8e6, #fff3cd);
+  border: 1px solid #ffe082;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin: 28px 0 10px;
+  font-size: 1.02rem;
+  color: #5d4037;
+}
+.alert-email strong {
+  color: #c62828;
+}
+.section-intro {
+  background: #f8fdf9;
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  border: 1px solid #eab9b9;
+}
+.last-updated {
+  font-size: 0.92rem;
+  color: #888;
+  margin-top: 8px;
+}
+.contact-box .heading-title h2 {
+  color: #e74c3c;
+  font-weight: 700;
+}
+.contact-box .heading-title p {
+  color: #666;
+  font-size: 1.1rem;
+}

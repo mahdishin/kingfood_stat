@@ -1,0 +1,497 @@
+
+/* =========================================
+   KINGFOOD - IRANIAN FOOD PAGE
+   Modern Persian Food Editorial Design
+========================================= */
+
+.iranian-food-page {
+    --if-accent: #8b1538;
+    --if-accent-dark: #67102b;
+    --if-text: #292526;
+    --if-muted: #777174;
+    --if-border: #ded8da;
+    --if-surface: #ffffff;
+
+    width: 100%;
+    color: var(--if-text);
+    background: transparent;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.iranian-food-page *,
+.iranian-food-page *::before,
+.iranian-food-page *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.iranian-food-content {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+    padding: 55px 0 75px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.iranian-food-header {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.iranian-food-header h1 {
+    margin: 0 0 20px;
+    color: var(--if-text);
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.25;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.iranian-food-header p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: var(--if-muted);
+    font-size: 16px;
+    line-height: 2;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   FOOD LIST
+========================================= */
+
+.iranian-food-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+/* =========================================
+   FOOD ITEM
+========================================= */
+
+.iranian-food-item {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: 42px;
+
+    width: 100%;
+    padding: 36px 0;
+
+    border-bottom: 1px dashed var(--if-border);
+
+    position: relative;
+}
+
+.iranian-food-item:first-child {
+    padding-top: 0;
+}
+
+.iranian-food-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+
+/* =========================================
+   FOOD IMAGE
+========================================= */
+
+.iranian-food-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #f3eff0;
+    position: relative;
+}
+
+.iranian-food-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    transition:
+        transform 0.65s cubic-bezier(.2, .7, .3, 1),
+        filter 0.4s ease;
+}
+
+.iranian-food-item:hover .iranian-food-image img {
+    transform: scale(1.045);
+}
+
+
+/* =========================================
+   FOOD INFORMATION
+========================================= */
+
+.iranian-food-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+}
+
+.iranian-food-info h2 {
+    position: relative;
+
+    margin: 0 0 17px;
+    padding-bottom: 13px;
+
+    color: var(--if-text);
+    font-size: clamp(23px, 2.5vw, 29px);
+    line-height: 1.35;
+    font-weight: 800;
+}
+
+.iranian-food-info h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 55px;
+    height: 3px;
+
+    background: var(--if-accent);
+    border-radius: 10px;
+}
+
+.iranian-food-info p {
+    margin: 0 0 23px;
+
+    color: var(--if-muted);
+    font-size: 15px;
+    line-height: 2;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   VIEW DISH BUTTON
+========================================= */
+
+.iranian-food-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-width: 145px;
+    min-height: 46px;
+    padding: 11px 22px;
+
+    color: #ffffff !important;
+    background: var(--if-accent);
+
+    border: 1px solid var(--if-accent);
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.iranian-food-button:hover {
+    background: var(--if-accent-dark);
+    border-color: var(--if-accent-dark);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 18px rgba(139, 21, 56, 0.18);
+}
+
+.iranian-food-button:focus-visible {
+    outline: 3px solid rgba(139, 21, 56, 0.3);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    .iranian-food-content {
+        width: 90%;
+        padding: 45px 0 60px;
+    }
+
+    .iranian-food-item {
+        gap: 25px;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        padding: 30px 0;
+    }
+
+    .iranian-food-image {
+        height: 235px;
+    }
+
+    .iranian-food-info h2 {
+        font-size: 23px;
+    }
+
+    .iranian-food-info p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .iranian-food-content {
+        width: 91%;
+        padding: 35px 0 45px;
+    }
+
+    .iranian-food-header {
+        margin-bottom: 38px;
+    }
+
+    .iranian-food-header h1 {
+        font-size: 29px;
+        letter-spacing: -0.5px;
+        margin-bottom: 14px;
+    }
+
+    .iranian-food-header p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .iranian-food-item {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 28px 0;
+    }
+
+    .iranian-food-image {
+        height: 235px;
+        border-radius: 13px;
+    }
+
+    .iranian-food-info h2 {
+        font-size: 24px;
+        margin-bottom: 14px;
+    }
+
+    .iranian-food-info p {
+        font-size: 14px;
+        line-height: 1.95;
+        margin-bottom: 18px;
+    }
+
+    .iranian-food-button {
+        min-height: 44px;
+        min-width: 135px;
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .iranian-food-image {
+        height: 205px;
+    }
+
+    .iranian-food-info h2 {
+        font-size: 21px;
+    }
+
+    .iranian-food-header h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .iranian-food-page *,
+    .iranian-food-page *::before,
+    .iranian-food-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+/* Persian Food Hero */
+
+.iranian-food-hero {
+    position: relative;
+    min-height: 430px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 20px;
+    margin-bottom: 55px;
+
+    /* Replace with your own image */
+    background-image: url("/static/images/cat_explanation/iranian_foods/hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Dark overlay */
+.iranian-food-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 10, 14, 0.82),
+        rgba(20, 10, 14, 0.48),
+        rgba(20, 10, 14, 0.18)
+    );
+    transition: background 0.4s ease;
+}
+
+/* Hero content */
+.iranian-food-hero-content {
+    width: min(900px, 88%);
+    padding: 75px 0;
+    color: #fff;
+    text-align: left;
+}
+
+.iranian-food-hero-label {
+    display: inline-block;
+    color: #f2c7d4;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.iranian-food-hero h1 {
+    color: #fff;
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 0 0 20px;
+}
+
+.iranian-food-hero p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0 0 28px;
+}
+
+.iranian-food-hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 27px;
+    border-radius: 8px;
+    background: #8b1538;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.iranian-food-hero-button:hover {
+    background: #a51d47;
+    transform: translateY(-3px);
+    color: #fff;
+}
+
+/* Image hover effect */
+.iranian-food-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: inherit;
+    background-position: inherit;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: transform 0.7s ease;
+}
+
+.iranian-food-hero:hover::before {
+    transform: scale(1.06);
+}
+
+.iranian-food-hero:hover .iranian-food-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(20, 10, 14, 0.88),
+        rgba(20, 10, 14, 0.55),
+        rgba(20, 10, 14, 0.25)
+    );
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .iranian-food-hero {
+        min-height: 370px;
+        border-radius: 13px;
+        margin-bottom: 35px;
+    }
+
+    .iranian-food-hero-content {
+        width: 88%;
+        padding: 55px 0;
+    }
+
+    .iranian-food-hero h1 {
+        font-size: 34px;
+    }
+
+    .iranian-food-hero p {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .iranian-food-hero::before,
+    .iranian-food-hero-overlay,
+    .iranian-food-hero-button {
+        transition: none;
+    }
+}

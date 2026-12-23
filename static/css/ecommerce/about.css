@@ -1,0 +1,115 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+/* About page (and the home page "About" section):
+   about section layout and the About button.
+   The shared page hero (.all-page-title / .page-breadcrumb)
+   and #back-to-top are styled globally in style.css and
+   css/site-process/include/footer.css. */
+
+.about-section-box {
+  background: var(--bg, #f5f5f7);
+  padding: 80px 0;
+}
+
+.about-section-box .inner-column {
+  height: 100%;
+  padding: 2.5rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: var(--radius-lg, 24px);
+
+  box-shadow: var(--glass-shadow, 0 12px 40px rgba(0, 0, 0, 0.12));
+}
+
+.about-section-box img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+
+  object-fit: cover;
+
+  border-radius: var(--radius-lg, 24px);
+  box-shadow: var(--glass-shadow, 0 12px 40px rgba(0, 0, 0, 0.12));
+}
+
+.about-section-box h1,
+.about-section-box h2 {
+  margin-bottom: 0.5rem;
+
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.about-section-box h1 span,
+.about-section-box h2 span,
+.about-section-box .inner-column h1 span {
+  color: var(--accent, #e74c3c);
+}
+
+.about-section-box .inner-column h1 {
+  font-family: 'Arbutus Slab', serif;
+  font-size: 30px;
+  color: #010101;
+}
+
+.about-section-box h4 {
+  margin-bottom: 1.1rem;
+
+  color: var(--accent, #e74c3c);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.about-section-box p {
+  margin-bottom: 1.5rem;
+
+  color: var(--text-muted, #555);
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.about-section-box .btn-outline-new-white {
+  display: inline-block;
+
+  margin: 0.3rem 0.3rem 0.3rem 0;
+  padding: 0.7rem 1.6rem !important;
+
+  background: var(--accent, #e74c3c) !important;
+  border: none !important;
+  border-radius: 50px !important;
+
+  color: #fff !important;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+.about-section-box .btn-outline-new-white:hover {
+  background: var(--accent-hover, #c0392b) !important;
+
+  color: #fff !important;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(231, 76, 60, 0.3);
+}
+
+@media (max-width: 991.98px) {
+
+  .about-section-box img {
+    min-height: 280px;
+    margin-bottom: 1.5rem;
+  }
+
+}

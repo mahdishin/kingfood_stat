@@ -1,6 +1,7 @@
-/* only small desktops */
-/* tablets */
-/* only small tablets */
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
 @media only screen and (min-width: 992px) and (max-width: 1180px) {
 	.footer-area h3{
 		font-size: 18px;
@@ -31,7 +32,6 @@
 	}
 }
 
-/* mobile or only mobile */
 @media (max-width: 767px) {
 	.navbar-light .navbar-brand{
 		margin-left: 15px;

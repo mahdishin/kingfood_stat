@@ -1,0 +1,460 @@
+
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY
+   Homepage Styles
+   Optimized for CLS stability
+========================================================== */
+
+/* ==========================================================
+   HERO SLIDER
+========================================================== */
+
+.cover-slides {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 620px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Keep all slides inside the same reserved area */
+.cover-slides .slides-container {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.cover-slides .slides-container li {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Slide images */
+.cover-slides .slides-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Dark overlay */
+.cover-slides .slides-container li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.35) 0%,
+        rgba(0, 0, 0, 0.55) 100%
+    );
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* ==========================================================
+   HERO CONTENT
+========================================================== */
+
+.cover-slides .container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+}
+
+.cover-slides .container > .row {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.cover-slides h1,
+.cover-slides h2,
+.cover-slides .slider-title-h2 {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.cover-slides p {
+    font-size: 1.15rem;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================================
+   SLIDER NAVIGATION
+========================================================== */
+
+.slides-navigation a {
+    position: absolute;
+    top: 50%;
+
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px !important;
+    height: 52px !important;
+
+    background: rgba(255, 255, 255, 0.2) !important;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+
+    color: #fff !important;
+    font-size: 20px;
+
+    transform: translateY(-50%);
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.slides-navigation a i {
+    font-size: 40px;
+    line-height: 1;
+}
+
+.slides-navigation a:hover {
+    background: rgba(255, 255, 255, 0.9) !important;
+    color: var(--accent) !important;
+    transform: translateY(-50%) scale(1.08);
+}
+
+/* Pagination */
+
+.slides-pagination a {
+    border: 2px solid #fff;
+}
+
+.slides-pagination a.current {
+    background: var(--accent);
+    border: 2px solid var(--accent);
+}
+
+/* ==========================================================
+   HERO BUTTON
+========================================================== */
+
+.btn-outline-new-white {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.15) !important;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1.5px solid rgba(255, 255, 255, 0.6) !important;
+    border-radius: 50px !important;
+
+    color: #fff !important;
+
+    padding: 0.85rem 2.2rem !important;
+
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn-outline-new-white:hover {
+    background: rgba(255, 255, 255, 0.95) !important;
+    color: var(--accent) !important;
+    border-color: #fff !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================
+   FLOATING MENU BUTTON
+========================================================== */
+
+.floating-menu-btn {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(20px);
+
+    transition:
+        opacity 0.4s ease,
+        visibility 0.4s ease,
+        transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.floating-menu-btn.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    transform: translateY(0);
+}
+
+.floating-menu-btn .menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 0.85rem 1.6rem;
+
+    direction: ltr;
+    text-align: center;
+    white-space: nowrap;
+
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50px;
+
+    color: var(--text-dark);
+    font-weight: 700;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.floating-menu-btn .menu-btn:hover {
+    background: var(--accent);
+    color: #fff;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 14px 35px rgba(231, 76, 60, 0.35);
+}
+
+.btn-text-container {
+    position: relative;
+    min-width: 120px;
+    height: 1.5rem;
+
+    direction: ltr;
+    text-align: center;
+}
+
+.btn-text {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    white-space: nowrap;
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+}
+
+.btn-text.active {
+    opacity: 1;
+}
+
+.arrow-down {
+    display: inline-block;
+    font-size: 1.1rem;
+    transition: transform 0.3s ease;
+}
+
+.menu-btn:hover .arrow-down {
+    transform: translateY(3px);
+}
+.arrow-down {
+    animation: arrowBounce 1.2s ease-in-out infinite;
+}
+
+@keyframes arrowBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-50px);
+    }
+}
+/* ==========================================================
+   CUSTOMER REVIEWS
+========================================================== */
+
+.customer-reviews-box {
+    background: #f5f5f7;
+    padding: 90px 0 100px;
+}
+
+.customer-reviews-box .carousel-item {
+    background: rgba(255, 255, 255, 0.7);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius-lg);
+
+    padding: 2.5rem 2rem;
+
+    box-shadow: var(--glass-shadow);
+}
+
+/* Review images */
+
+.customer-reviews-box .img-box {
+    width: 90px;
+    height: 90px;
+
+    flex-shrink: 0;
+
+    border: 3px solid rgba(231, 76, 60, 0.3) !important;
+
+    overflow: hidden;
+}
+
+.customer-reviews-box .img-box img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* Review carousel controls */
+
+.customer-reviews-box .carousel-control-prev,
+.customer-reviews-box .carousel-control-next {
+    position: absolute;
+
+    width: 48px;
+    height: 48px;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 50%;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    opacity: 1;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.customer-reviews-box .carousel-control-prev {
+    left: -20px;
+}
+
+.customer-reviews-box .carousel-control-next {
+    right: -20px;
+}
+
+.customer-reviews-box .carousel-control-prev i,
+.customer-reviews-box .carousel-control-next i {
+    color: var(--text-dark);
+    font-size: 1.3rem;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 991.98px) {
+
+    .customer-reviews-box .carousel-control-prev {
+        left: 5px;
+    }
+
+    .customer-reviews-box .carousel-control-next {
+        right: 5px;
+    }
+
+}
+
+@media (max-width: 767.98px) {
+
+    .cover-slides {
+        min-height: 520px;
+    }
+
+    .floating-menu-btn {
+        bottom: 20px;
+        right: 16px;
+    }
+
+    .floating-menu-btn .menu-btn {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.9rem;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .cover-slides {
+        min-height: 520px;
+    }
+
+    .cover-slides p {
+        font-size: 1rem;
+    }
+
+    .cover-slides h1,
+    .cover-slides h2 {
+        letter-spacing: -0.3px;
+    }
+
+}
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .floating-menu-btn,
+    .floating-menu-btn .menu-btn,
+    .btn-outline-new-white,
+    .slides-navigation a {
+        transition: none !important;
+    }
+
+}

@@ -1,0 +1,100 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+:root {
+            --primary: #0d6efd;
+            --primary-soft: #e7f1ff;
+            --success: #198754;
+            --warning: #ffc107;
+            --gray: #6c757d;
+            --light: #f8f9fa;
+            --dark: #212529;
+        }
+
+        body {
+            background: var(--light);
+            color: var(--dark);
+        }
+
+        .ticket-header {
+            background: white;
+            border-radius: 16px;
+            padding: 1.5rem 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            margin-bottom: 2rem;
+        }
+
+        .ticket-subject {
+            font-weight: 700;
+            font-size: 1.6rem;
+            margin: 0;
+        }
+
+        .badge-status {
+            font-size: 0.95rem;
+            padding: 0.55em 1.1em;
+            border-radius: 50px;
+        }
+
+        .user-card,
+        .messages-card,
+        .reply-card {
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            margin-bottom: 1.5rem;
+            background: white;
+        }
+
+        .user-info-grid {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 1rem;
+            align-items: start;
+        }
+
+        .message-item {
+            padding: 1.25rem 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            background: var(--light);
+            position: relative;
+        }
+
+        .message-item.admin {
+            background: var(--primary-soft);
+            border-left: 4px solid var(--primary);
+        }
+
+        .message-meta {
+            font-size: 0.85rem;
+            color: var(--gray);
+            margin-bottom: 0.6rem;
+        }
+
+        .message-author {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .reply-box textarea {
+            border-radius: 12px;
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .btn-reply {
+            padding: 0.65rem 1.8rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 576px) {
+            .user-info-grid {
+                grid-template-columns: 1fr;
+            }
+            .ticket-header {
+                padding: 1.2rem;
+            }
+        }
+    

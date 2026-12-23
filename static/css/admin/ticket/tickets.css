@@ -1,0 +1,111 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+:root {
+            --primary: #0d6efd;
+            --primary-soft: #e7f1ff;
+            --success: #198754;
+            --warning: #ffc107;
+            --danger: #dc3545;
+            --gray: #6c757d;
+            --light: #f8f9fa;
+            --dark: #212529;
+        }
+
+        body {
+            background: var(--light);
+        }
+
+        .page-header {
+            background: white;
+            border-radius: 16px;
+            padding: 1.8rem 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            margin-bottom: 2.5rem;
+        }
+
+        .page-title {
+            font-weight: 700;
+            margin: 0;
+            font-size: 1.75rem;
+        }
+
+        .ticket-table-card {
+            border: none;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+            background: white;
+        }
+
+        .table {
+            margin-bottom: 0;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+
+        .table thead th {
+            background: #f1f3f5;
+            color: #495057;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            border: none;
+            padding: 1rem 1.25rem;
+            white-space: nowrap;
+        }
+
+        .table tbody tr {
+            transition: background-color 0.15s;
+        }
+
+        .table tbody tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        .table td {
+            vertical-align: middle;
+            padding: 1.1rem 1.25rem;
+            border-top: 1px solid #e9ecef;
+            border-bottom: none;
+        }
+
+        .badge-status {
+            font-size: 0.9rem;
+            padding: 0.5em 1em;
+            border-radius: 50px;
+            font-weight: 500;
+        }
+
+        .btn-open {
+            padding: 0.45rem 1.1rem;
+            font-size: 0.9rem;
+            border-radius: 8px;
+        }
+
+        .empty-state {
+            padding: 4rem 2rem;
+            text-align: center;
+            color: var(--gray);
+        }
+
+        .empty-state .lead {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .table-responsive {
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .table thead th,
+            .table td {
+                padding: 0.9rem 1rem;
+                font-size: 0.95rem;
+            }
+        }
+    

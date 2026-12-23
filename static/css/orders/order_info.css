@@ -1,0 +1,349 @@
+/* ==========================================================
+   KINGFOOD | RESTAURANT, PERSIAN FOOD & BAKERY | KINGFOOD.CA
+========================================================== */
+
+:root {
+      --kf-bg: #f5f2ee;
+      --kf-card: #ffffff;
+      --kf-accent: #d85a30;
+      --kf-accent-light: #faece7;
+      --kf-accent-mid: #f0997b;
+      --kf-dark: #1c1a18;
+      --kf-muted: #7a7570;
+      --kf-border: #e8e4df;
+      --kf-success: #1d9e75;
+      --kf-success-bg: #e1f5ee;
+      --kf-info: #185fa5;
+      --kf-info-bg: #e6f1fb;
+      --kf-radius: 16px;
+      --kf-radius-sm: 10px;
+      --kf-shadow: 0 2px 16px rgba(28, 26, 24, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Sora', sans-serif;
+      background: var(--kf-bg);
+      color: var(--kf-dark);
+      min-height: 100vh;
+    }
+
+    .kf-page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .kf-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--kf-muted);
+      margin-bottom: 28px;
+    }
+    .kf-breadcrumb a {
+      color: var(--kf-accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .kf-breadcrumb a:hover { text-decoration: underline; }
+    .kf-breadcrumb span { font-size: 10px; }
+
+    .kf-page-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--kf-accent);
+      margin-bottom: 6px;
+    }
+    .kf-page-heading {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--kf-dark);
+      margin-bottom: 28px;
+    }
+
+    .kf-card {
+      background: var(--kf-card);
+      border-radius: var(--kf-radius);
+      border: 1px solid var(--kf-border);
+      box-shadow: var(--kf-shadow);
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .kf-card-header {
+      padding: 20px 24px 18px;
+      border-bottom: 1px solid var(--kf-border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .kf-card-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--kf-accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .kf-card-icon svg { width: 17px; height: 17px; stroke: var(--kf-accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .kf-card-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--kf-dark);
+    }
+    .kf-card-body { padding: 22px 24px; }
+
+    .kf-user-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .kf-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--kf-accent-light);
+      flex-shrink: 0;
+    }
+    .kf-user-name {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--kf-dark);
+      line-height: 1.2;
+    }
+    .kf-user-handle {
+      font-size: 13px;
+      color: var(--kf-accent);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+    .kf-user-email {
+      font-size: 13px;
+      color: var(--kf-muted);
+      margin-top: 2px;
+    }
+
+    .kf-order-banner {
+      background: var(--kf-dark);
+      border-radius: var(--kf-radius);
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kf-order-banner-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 4px;
+    }
+    .kf-order-code {
+      font-family: 'DM Mono', monospace;
+      font-size: 20px;
+      font-weight: 500;
+      color: #ffffff;
+      letter-spacing: 0.04em;
+    }
+    .kf-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .kf-status-pill.pending  { background: #faeeda; color: #854f0b; }
+    .kf-status-pill.confirmed { background: var(--kf-success-bg); color: #0f6e56; }
+    .kf-status-pill.delivered { background: var(--kf-success-bg); color: #0f6e56; }
+    .kf-status-pill.cancelled { background: #fcebeb; color: #a32d2d; }
+    .kf-status-pill.default  { background: var(--kf-info-bg); color: var(--kf-info); }
+
+    .kf-info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .kf-info-cell {
+      background: var(--kf-bg);
+      border-radius: var(--kf-radius-sm);
+      padding: 14px 16px;
+      border: 1px solid var(--kf-border);
+    }
+    .kf-info-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--kf-muted);
+      margin-bottom: 5px;
+    }
+    .kf-info-value {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--kf-dark);
+    }
+
+    .kf-discount-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      background: var(--kf-success-bg);
+      border: 1px solid #9fe1cb;
+      border-radius: var(--kf-radius-sm);
+      margin-top: 12px;
+    }
+    .kf-discount-icon {
+      font-size: 18px;
+    }
+    .kf-discount-text {
+      font-size: 13px;
+      color: #0f6e56;
+    }
+    .kf-discount-code {
+      font-family: 'DM Mono', monospace;
+      font-weight: 500;
+      font-size: 13px;
+      background: rgba(15,110,86,0.12);
+      padding: 2px 8px;
+      border-radius: 5px;
+      color: #085041;
+    }
+
+    .kf-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--kf-border);
+    }
+    .kf-item-row:last-child { border-bottom: none; }
+    .kf-item-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--kf-accent-mid);
+      flex-shrink: 0;
+    }
+    .kf-item-name {
+      flex: 1;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--kf-dark);
+    }
+    .kf-item-qty {
+      font-size: 13px;
+      color: var(--kf-muted);
+      background: var(--kf-bg);
+      border: 1px solid var(--kf-border);
+      border-radius: 6px;
+      padding: 2px 9px;
+      font-weight: 500;
+    }
+    .kf-item-price {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--kf-dark);
+      min-width: 70px;
+      text-align: right;
+      font-family: 'DM Mono', monospace;
+    }
+
+    .kf-address-block {
+      font-size: 15px;
+      color: var(--kf-dark);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .kf-address-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--kf-muted);
+      margin-bottom: 4px;
+    }
+    .kf-map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--kf-radius-sm);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 2px solid var(--kf-accent);
+      color: var(--kf-accent);
+      background: transparent;
+      transition: background 0.18s, color 0.18s;
+    }
+    .kf-map-btn:hover {
+      background: var(--kf-accent);
+      color: #fff;
+    }
+    .kf-map-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+    .kf-pickup-tag {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 18px;
+      background: var(--kf-info-bg);
+      border: 1px solid #b5d4f4;
+      border-radius: var(--kf-radius-sm);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--kf-info);
+    }
+    .kf-pickup-tag svg { width: 18px; height: 18px; stroke: var(--kf-info); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    .kf-total-card {
+      background: var(--kf-accent);
+      border-radius: var(--kf-radius);
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .kf-total-label {
+      font-size: 14px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.75);
+    }
+    .kf-total-amount {
+      font-size: 30px;
+      font-weight: 700;
+      color: #ffffff;
+      font-family: 'DM Mono', monospace;
+    }
+
+    @media (max-width: 540px) {
+      .kf-page { padding: 24px 14px 60px; }
+      .kf-page-heading { font-size: 21px; }
+      .kf-order-code { font-size: 16px; }
+      .kf-total-amount { font-size: 24px; }
+      .kf-card-body { padding: 18px 16px; }
+      .kf-card-header { padding: 16px 16px 14px; }
+      .kf-user-row { gap: 14px; }
+      .kf-avatar { width: 52px; height: 52px; }
+    }
+  

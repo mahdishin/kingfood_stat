@@ -1,77 +1,225 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url>
-<loc>https://kingfood.ca/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/menu/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/about/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/contact/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/gallery/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/privacy_policy</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/terms_of_use</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/stuff/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/releases/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/food_deatails/kabab-koobideh/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/food_deatails/joojeh-kabab/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/food_deatails/gheimeh-vegeterian/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/food_deatails/ghormeh-sabzi-vegetarian/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/food_deatails/ghormeh-sabzi/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.9</priority>
-</url>
-<url>
-<loc>https://kingfood.ca/food_deatails/gheimeh/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.9</priority>
-</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kingfood.ca/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/about/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/blog/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/blog/post-aKkyx9ew/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/contact/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/faq/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/abgoosht-dizi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/adas-polo/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/albaloo-polo/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/apple-cinnamon-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/ash-reshteh/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/baghali-polo-ba-mahicheh/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/barbari-bread/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/borani-esfenaj/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/bottled-water/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/butter-tart-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/canada-dry-ginger-ale-green-gold/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/cardamom-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/cheeseburger/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/chelo-kebab-koobideh/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/chicken-burger/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/chicken-nuggets/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/chicken-sandwich/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/chicken-wings/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/chocolate-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/coca-cola-classic-black-cola/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/coffee-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/dolmeh-barg-mo/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/double-burger/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/faloodeh-shirazi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/fesenjan/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/fish-and-chips/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/french-fries/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/fried-chicken/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/gheimeh/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/ghormeh-sabzi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/hamburger/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/hot-dog/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/joojeh-kebab/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/kalam-polo-shirazi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/kashk-bademjan/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/kebab-barg/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/kofteh-tabrizi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/loobia-polo/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/maple-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/marble-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/mast-o-khiar/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/mirza-ghasemi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/nanaimo-bar-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/pancake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/pepperoni-pizza/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/pepsi-cola-classic-blue-cola/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/pizza/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/pound-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/red-velvet-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/sabzi-polo-ba-mahi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/saffron-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/salad-shirazi/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/sangak-bread/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/saskatoon-berry-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/shawarma/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/sholeh-zard-persian-saffron-rice-pudding/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/sprite-lemon-lime/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/submarine-sandwich/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/tahchin-morgh/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/walnut-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/yazdi-cake/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/food-details/zereshk-polo-ba-morgh/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/gallery/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/menu/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/order-prpo/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/prpo/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/stuff/</loc>
+  </url>
+  <url>
+    <loc>https://kingfood.ca/tms/</loc>
+  </url>
 </urlset>
